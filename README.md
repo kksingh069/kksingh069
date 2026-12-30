@@ -26,8 +26,8 @@ I'm a software developer from Delhi. I design the screens, write the API and the
 ### Latest work
 
 <!-- latest:start -->
+- **Portfolio**, 30 Dec 2026: [Smooth round cable down to the footer, where it plugs in; About scrolls normally; Tracewise content updated](https://github.com/kksingh069/My_Portfolio2.O/commit/877e27ce7548f2960e013c219ab8f690d4311b9a)
 - **Tracewise**, 30 Dec 2026: [Investigator: every alert explains itself, and a fix is tested on real calls](https://github.com/kksingh069/tracewise/commit/3ecc88deb1a44963dc8d57689df53827b0eba104)
-- **Portfolio**, 27 Dec 2026: [Let's talk opens a box with a form, email and WhatsApp](https://github.com/kksingh069/My_Portfolio2.O/commit/85ae05eed26e3aeb53f26cd70a1956d469b1a998)
 - **Evendoor**, 26 Dec 2026: [Admin: landlord answers, settlements and letters as counts and steps](https://github.com/kksingh069/evendoor/commit/095395603dd2afb0006576fd2c8945c5e5b8dec7)
 <!-- latest:end -->
 
